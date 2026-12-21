@@ -308,7 +308,7 @@ export default function App() {
               onOpenUnit={handleOpenUnit}
             />
 
-            <div className="px-4 sm:px-6 lg:px-8">
+            {/* <div className="px-4 sm:px-6 lg:px-8">
 
               <PreTemporadaDestaque
 
@@ -316,7 +316,7 @@ export default function App() {
 
               />
 
-            </div>
+            </div> */}
 
 
 
