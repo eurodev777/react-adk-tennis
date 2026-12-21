@@ -47,11 +47,11 @@ import promenac from "./assets/promenac.jpeg";
 import utr from "./assets/utr.jpeg";
 import itamirim from "./assets/itamirim.png";
 // PROGRAMAS
-import babytenis from "./assets/baby-tenis.jpeg"
-import adkkids from "./assets/adk-kids.jpeg"
-import precompeticao from "./assets/pre-competicao.jpeg"
-import competicao from "./assets/competicao.jpeg"
-import altorendimento from "./assets/alto-rendimento.jpeg"
+import babytenis from "./assets/baby-tenis.jpeg";
+import adkkids from "./assets/adk-kids.jpeg";
+import precompeticao from "./assets/pre-competicao.jpeg";
+import competicao from "./assets/competicao.jpeg";
+import altorendimento from "./assets/alto-rendimento.jpeg";
 
 export const banners: Banner[] = [
   {
@@ -139,7 +139,7 @@ export const sponsors: Sponsor[] = [
     customSvgType: playtennis,
     websiteUrl: "https://www.playtennis.com.br",
   },
-    {
+  {
     id: 8,
     name: "Itamirim",
     category: "Parceria",
@@ -148,7 +148,7 @@ export const sponsors: Sponsor[] = [
   },
 ];
 
-export const programs: Program[] = [
+export const programs = [
   {
     id: "baby-tenis",
     title: "Baby Tênis",
@@ -164,8 +164,7 @@ export const programs: Program[] = [
       "45 minutos de duração",
       "Turmas de 4 a 8 alunos",
     ],
-    image:
-      babytenis,
+    image: babytenis,
   },
 
   {
@@ -241,6 +240,34 @@ export const programs: Program[] = [
     ],
     image: altorendimento,
   },
+
+  {
+    id: "adk-master-30",
+    title: "ADK Master 30+",
+    subtitle:
+      "Programa exclusivo da ADK Sorocaba para tenistas adultos que buscam evolução técnica, desenvolvimento tático e desempenho competitivo.",
+    description:
+      "O ADK Master 30+ é um programa exclusivo da ADK Sorocaba, voltado para tenistas de 30 anos ou mais, dos níveis intermediário e avançado. Com a metodologia ADK aplicada ao tênis adulto, o programa oferece treinamentos estruturados para aperfeiçoamento técnico dos golpes, consistência, desenvolvimento tático, construção de pontos, plano de jogo e tomada de decisão. É ideal para quem deseja melhorar seu desempenho, especialmente em rankings, torneios e competições. Os treinos acontecem em grupos organizados por nível, com acompanhamento da equipe ADK Tennis. A frequência e os horários são definidos conforme o perfil do tenista e a disponibilidade. O programa acontece exclusivamente na ADK Sorocaba, que conta com 9 quadras de saibro descobertas, na Rua Professor Magalhães de Noronha, 167 — Sorocaba/SP. Responsável: Thomas Arnold. Horários e valores mediante consulta.",
+    ageRange: "A partir de 30 anos",
+    target: "Intermediário e avançado",
+    features: [
+      "Treinamentos de segunda a quinta-feira",
+      "Opções de 1 ou 2 treinos por semana",
+      "Intermediário: treinos de 1 hora",
+      "Avançado: treinos de 1h30",
+      "Grupos de 1 a 4 tenistas, organizados por nível",
+      "Aperfeiçoamento técnico e consistência dos golpes",
+      "Desenvolvimento tático e construção de pontos",
+      "Plano de jogo e tomada de decisão",
+      "Aplicação em situações reais de partida",
+      "Acompanhamento da equipe ADK Tennis",
+      "Exclusivo na ADK Sorocaba",
+      "Horários e valores sob consulta",
+    ],
+    image: altorendimento,
+    buttonLabel: "Quero conhecer o ADK Master",
+    buttonUrl: "https://wa.me/5547999235080",
+  },
 ];
 
 export const athletes: Athlete[] = [
@@ -259,8 +286,7 @@ export const athletes: Athlete[] = [
       "Representante do Brasil na Copa Davis.",
     ],
     image: atleta1,
-    bio:
-      "Rafael Matos é um dos principais duplistas brasileiros da atualidade. Campeão de Grand Slam e vencedor de diversos títulos ATP, representa o Brasil no circuito internacional e integra o trabalho de alto rendimento da ADK Tennis.",
+    bio: "Rafael Matos é um dos principais duplistas brasileiros da atualidade. Campeão de Grand Slam e vencedor de diversos títulos ATP, representa o Brasil no circuito internacional e integra o trabalho de alto rendimento da ADK Tennis.",
     status: "Ativo no Circuito ATP",
   },
   {
@@ -278,16 +304,14 @@ export const athletes: Athlete[] = [
       "Ex-nº 1 mundial juvenil e Top 15 ATP em duplas em 2026.",
     ],
     image: atleta2,
-    bio:
-      "Orlando Luz construiu uma trajetória de destaque desde o circuito juvenil e atualmente compete entre os principais duplistas do circuito ATP. Ao lado de Rafael Matos, vive uma das melhores temporadas de sua carreira em 2026.",
+    bio: "Orlando Luz construiu uma trajetória de destaque desde o circuito juvenil e atualmente compete entre os principais duplistas do circuito ATP. Ao lado de Rafael Matos, vive uma das melhores temporadas de sua carreira em 2026.",
     status: "Ativo no Circuito ATP",
   },
   {
     id: "igor-marcondes",
     name: "Igor Marcondes",
     category: "Profissional | Simples e Duplas",
-    achievement:
-      "Melhor ranking: nº 258 ATP em simples • nº 209 ATP em duplas",
+    achievement: "Melhor ranking: nº 258 ATP em simples • nº 209 ATP em duplas",
     highlights: [
       "Melhor ranking ATP de simples da carreira: nº 258.",
       "Melhor ranking ATP de duplas da carreira: nº 209.",
@@ -297,8 +321,7 @@ export const athletes: Athlete[] = [
       "Atleta ligado à ADK Tennis e à estrutura de treinamento de Itajaí.",
     ],
     image: atleta3,
-    bio:
-      "Igor Marcondes é tenista profissional brasileiro e atleta ligado à estrutura de alto rendimento da ADK Tennis. Canhoto, compete nos circuitos ATP Challenger e ITF em simples e duplas.",
+    bio: "Igor Marcondes é tenista profissional brasileiro e atleta ligado à estrutura de alto rendimento da ADK Tennis. Canhoto, compete nos circuitos ATP Challenger e ITF em simples e duplas.",
     status: "Ativo no Circuito Profissional",
   },
   {
@@ -315,8 +338,7 @@ export const athletes: Athlete[] = [
       "Experiência em torneios Challenger e competições profissionais internacionais.",
     ],
     image: atleta4,
-    bio:
-      "Marcelo Zormann é tenista profissional brasileiro com trajetória de destaque desde o circuito juvenil. Atualmente tem forte atuação nas duplas e compete regularmente no circuito profissional internacional.",
+    bio: "Marcelo Zormann é tenista profissional brasileiro com trajetória de destaque desde o circuito juvenil. Atualmente tem forte atuação nas duplas e compete regularmente no circuito profissional internacional.",
     status: "Ativo no Circuito Profissional",
   },
   {
@@ -333,8 +355,7 @@ export const athletes: Athlete[] = [
       "Experiência no circuito profissional nacional e internacional.",
     ],
     image: atleta5,
-    bio:
-      "Eduardo Ribeiro é tenista profissional brasileiro com atuação nos circuitos ATP Challenger e ITF. Compete tanto em simples quanto em duplas e integra o grupo de atletas profissionais ligados à ADK Tennis.",
+    bio: "Eduardo Ribeiro é tenista profissional brasileiro com atuação nos circuitos ATP Challenger e ITF. Compete tanto em simples quanto em duplas e integra o grupo de atletas profissionais ligados à ADK Tennis.",
     status: "Ativo no Circuito Profissional",
   },
   {
@@ -352,8 +373,7 @@ export const athletes: Athlete[] = [
       "Atleta da ADK PlayTennis Brasília.",
     ],
     image: atleta6,
-    bio:
-      "Luiza Fullana é atleta da ADK PlayTennis Brasília e compete no circuito profissional feminino. Em 2026, vive uma temporada de evolução, conquistando títulos profissionais e alcançando seus melhores rankings da carreira.",
+    bio: "Luiza Fullana é atleta da ADK PlayTennis Brasília e compete no circuito profissional feminino. Em 2026, vive uma temporada de evolução, conquistando títulos profissionais e alcançando seus melhores rankings da carreira.",
     status: "Ativa no Circuito Profissional",
   },
 ];
@@ -418,7 +438,8 @@ export const units = [
     description:
       "A unidade de Itajaí conta com uma estrutura completa para o desenvolvimento de atletas, reunindo quadras, preparação física, fisioterapia e diferentes recursos de suporte ao treinamento em um único ambiente.",
 
-    courts: "15 quadras, sendo elas, 10 descobertas de saibro, 3 cobertas de saibro e 2 rápidas.",
+    courts:
+      "15 quadras, sendo elas, 10 descobertas de saibro, 3 cobertas de saibro e 2 rápidas.",
 
     amenities: [
       "Academia completa para preparação física",
